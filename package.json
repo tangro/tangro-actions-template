@@ -25,7 +25,7 @@
     "@tangro/tangro-github-toolkit": "2.0.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@zeit/ncc": "0.22.3",
     "ejs": "7.0.2",
     "rimraf": "6.1.4",
