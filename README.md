@@ -58,12 +58,13 @@ Only use inside the action you are developing. Uses the README script to update 
 ### `npm run update-dependencies`
 
 Use here or inside the action you are developing to update the dependencies.
+TypeScript is excluded because ncc's TypeScript loader is incompatible with TypeScript 7.
 
 # FAQ
 
 ## Do I need to check-in the node_modules folder
 
-No. This template uses [@zeit/ncc](https://github.com/zeit/ncc) to automatically create and bundle a single `index.js` with the `node_modules` and code included.
+No. This template uses [@vercel/ncc](https://github.com/vercel/ncc) to automatically create and bundle a single `index.js` with the `node_modules` and code included.
 
 ## Can I put the `dist/` folder into the `.gitignore`
 
